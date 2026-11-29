@@ -1,0 +1,63 @@
+name: Deploy reading app to Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'articles/**'
+      - '.github/workflows/deploy-pages.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Check out articles
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check out PWA source
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.APP_REPOSITORY || format('{0}/my-readings-storage-app', github.repository_owner) }}
+          token: ${{ secrets.APP_READ_TOKEN || github.token }}
+          path: pwa
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: pwa/package-lock.json
+      - uses: actions/configure-pages@v6
+        id: pages
+      - run: npm ci
+        working-directory: pwa
+      - run: npm run build
+        working-directory: pwa
+        env:
+          SITE_BASE: ${{ steps.pages.outputs.base_path }}
+          ARTICLES_DIR: ${{ github.workspace }}/articles
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: pwa/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@v5
