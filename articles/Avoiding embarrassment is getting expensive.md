@@ -8,7 +8,7 @@ source_name: "Tornike Onoprishvili"
 source_url: "https://tornikeo.com/avoiding-embarrassment/"
 ---
 
-I saw [this post](https://x.com/aporia9n/status/2128268686620561556) by [@aporia9n](https://x.com/aporia9n) on X, replying to Sarah Guo's point that most problems in the world aren't bounded by intelligence. The whole post is good, especially this part:
+I saw [this post](https://x.com/aporia9n/status/2128268686620561556) by @aporia9n on X, replying to Sarah Guo's point that most problems in the world aren't bounded by intelligence. The whole post is good, especially this part:
 > If anything, one of the historical privileges of being very intelligent was that you could make quite a lot of money without ever having to sell anything yourself, risk much of your own capital or embarrass yourself publicly. Arguably the entire appeal of a lot of elite white collar careers.
 
 Growing up, our parents pushed us toward intellectual work: study hard, go to university, get a good desk job. The stated reason was to avoid physical labor and earn a comfortable life. Looking back, though, a big part of what all those years of studying actually bought us was a way to avoid embarrassment.
@@ -35,11 +35,11 @@ For a long time, being smart let you opt out of the uncomfortable, human parts o
 
 Whether AI makes desk-bound intellectual work cheap or just shrinks the number of people needed to do it, what stays valuable is mostly the stuff smart people tried to avoid. You have to talk to people, sell, deal with messy incentives, and risk looking foolish before you figure things out. Avoiding embarrassment used to be a free perk of technical careers. Now it comes with a real risk of ending up unemployed, and it's worth asking if keeping our dignity intact is really worth that risk.
 
-## 附录：两篇 X 帖子
+## Appendix: Two X posts
 
 ### 1. @aporia9n
 
-[作者主页](https://x.com/aporia9n) · [X 原帖](https://x.com/aporia9n/status/2128268686620561556)
+[Original post on X](https://x.com/aporia9n/status/2128268686620561556)
 
 > ppl always overestimate how much of the world is an intelligence problem
 >
@@ -59,7 +59,7 @@ Whether AI makes desk-bound intellectual work cheap or just shrinks the number o
 
 ### 2. Sarah Guo (@saranormous)
 
-[作者主页](https://x.com/saranormous) · [X 原帖](https://x.com/saranormous/status/2127977232203469110)
+[Original post on X](https://x.com/saranormous/status/2127977232203469110)
 
 > One of the most valuable skills in the age of superintelligence will be understanding which problems are actually intelligence-bounded. A surprising number of problems in the world (most) aren’t!
 >
